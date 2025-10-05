@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TecnoSaberes — Inicio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip">Saltar al contenido</a>
+
+  <header role="banner">
+    <div class="brand">
+      <img src="logo.png" alt="Logo de TecnoSaberes">
+      <h1>TecnoSaberes</h1>
+    </div>
+    <div class="controls" role="region" aria-label="Controles">
+      <button id="tts-page" title="Leer introducción">🔊</button>
+      <button id="increase-font" title="Aumentar letra">A+</button>
+      <button id="decrease-font" title="Disminuir letra">A−</button>
+      <button id="toggle-contrast" title="Contraste">Contraste</button>
+      <nav role="navigation" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="recursos.html">Recursos</a>
+        <a href="ejercicios.html">Ejercicios</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="login.html">Ingresar</a>
+        <a href="registro.html">Registrarse</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section class="hero" aria-labelledby="welcome-title">
+      <h2 id="welcome-title">Bienvenido a TecnoSaberes</h2>
+      <p id="tts-text" class="muted">Pagina web escolar inclusiva para estudiantes de inclusión, aqui apoyamos a nuestros usuarios para que puedan aprender nuevas cosas cada dia de una forma mas comoda y entendida que se acople a sus nesecidades. Regístrate para acceder a ejercicios, lecturas y videos con subtítulos y transcripción.</p>
+      <div style="margin-top:.8rem">
+        <a class="btn" href="recursos.html">Ver recursos</a>
+        <a class="btn alt" href="ejercicios.html">Ir a ejercicios</a>
+      </div>
+    </section>
+
+    <section class="grid" aria-labelledby="what-title">
+      <h3 id="what-title">¿Qué comodidades ofrecemos?</h3>
+      <div class="card"><strong>Lectura en voz</strong><p class="muted">Textos leídos en voz para quienes lo necesiten.</p></div>
+      <div class="card"><strong>Ajustes de fuente y contraste</strong><p class="muted">Mejora la legibilidad con controles rápidos.</p></div>
+      <div class="card"><strong>Navegación por teclado</strong><p class="muted">Usa tab/enter para recorrer la plataforma.</p></div>
+      <div class="card"><strong>Subtítulos y transcripción</strong><p class="muted">Videos y audios con subtítulos y textos transcritos.</p></div>
+    </section>
+
+    <section class="card" aria-labelledby="status-title">
+      <h3 id="status-title">Estado de sesión</h3>
+      <div id="user-status" class="muted">No hay sesión iniciada. <a href="login.html">Iniciar sesión</a> o <a href="registro.html">registrarse</a>.</div>
+    </section>
+  </main>
+
+  <footer role="contentinfo"><small>© <span id="year">2025</span> TecnoSaberes — "Aprender es para todos" </small></footer>
+</body>
+</html>
+

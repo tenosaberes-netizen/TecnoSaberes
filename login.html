@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ingresar - TecnoSaberes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip">Saltar al contenido</a>
+  <header role="banner">
+    <div class="brand"><img src="logo.png" alt="Logo de TecnoSaberes"><h1>TecnoSaberes</h1></div>
+    <nav role="navigation"><a href="index.html">Inicio</a><a href="recursos.html">Recursos</a><a href="ejercicios.html">Ejercicios</a></nav>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section class="card" aria-labelledby="ltitle">
+      <h2 id="ltitle">Iniciar sesión</h2>
+      <form id="loginForm" aria-describedby="lhelp">
+        <div id="lhelp" class="muted">Introduce tu correo y contraseña</div>
+
+        <label for="lemail">Correo electrónico</label>
+        <input id="lemail" name="email" type="email" required>
+
+        <label for="lpassword">Contraseña</label>
+        <input id="lpassword" name="password" type="password" required>
+
+        <div style="display:flex;gap:.5rem">
+          <button class="btn" type="submit">Entrar</button>
+          <a class="linkish" href="registro.html">Crear cuenta</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer role="contentinfo"><small>© 2025 TecnoSaberes - "Aprender es para todos" </small></footer>
+</body>
+</html>

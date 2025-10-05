@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <background-image src="fondo.png"></background-image>
+  <title>Contacto - TecnoSaberes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip">Saltar al contenido</a>
+  <header role="banner">
+    <div class="brand"><img src="logo.png" alt="Logo de TecnoSaberes"><h1>TecnoSaberes</h1></div>
+    <nav role="navigation"><a href="index.html">Inicio</a><a href="recursos.html">Recursos</a><a href="ejercicios.html">Ejercicios</a></nav>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section class="card" aria-labelledby="ctitle">
+      <h2 id="ctitle">Contacto</h2>
+      <p class="muted">Envía tu mensaje o sugerencia.</p>
+      <form id="contactForm">
+        <label for="cname">Nombre</label>
+        <input id="cname" type="text" required>
+        <label for="cemail">Correo</label>
+        <input id="cemail" type="email" required>
+        <label for="cmsg">Mensaje</label>
+        <textarea id="cmsg" required></textarea>
+        <button class="btn" type="submit">Enviar</button>
+        <div id="contactMsg" class="muted" aria-live="polite" style="margin-top:.6rem"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer role="contentinfo"><small>© 2025 TecnoSaberes - "Aprender es para todos"</small></footer>
+</body>
+</html>

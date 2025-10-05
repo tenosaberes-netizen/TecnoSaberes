@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ejercicios - TecnoSaberes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip">Saltar al contenido</a>
+  <header role="banner">
+    <div class="brand"><img src="logo.png" alt="Logo de TecnoSaberes"><h1>TecnoSaberes</h1></div>
+    <nav role="navigation"><a href="index.html">Inicio</a><a href="recursos.html">Recursos</a><a href="ejercicios.html" aria-current="page">Ejercicios</a></nav>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <h2>Ejercicios por módulos</h2>
+    <p class="muted">Selecciona un módulo y realiza las actividades. Se recomienda iniciar sesión para guardar progreso (demo local).</p>
+
+    <section class="module" aria-labelledby="m1">
+      <h3 id="m1">Módulo 1 — Lectura (Comprensión)</h3>
+      <p id="mcq-text">María tiene un libro sobre plantas. Ella aprende que las hojas ayudan a la planta a obtener energía.</p>
+      <form id="mcqForm">
+        <fieldset>
+          <legend>Pregunta: ¿Qué aprenden sobre las hojas?</legend>
+          <label><input type="radio" name="q1" value="a"> Que son solo decorativas</label><br>
+          <label><input type="radio" name="q1" value="b"> Que ayudan a obtener energía (respuesta correcta)</label><br>
+          <label><input type="radio" name="q1" value="c"> Que no sirven para nada</label>
+        </fieldset>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <section class="module" aria-labelledby="m2">
+      <h3 id="m2">Módulo 2 — Matemáticas básicas</h3>
+      <form id="mathForm">
+        <label>Operando A <input id="m1" type="number" value="5"></label>
+        <label>Operando B <input id="m2" type="number" value="3"></label>
+        <label>Operación
+          <select id="mop">
+            <option value="sum">Suma</option>
+            <option value="sub">Resta</option>
+            <option value="mul">Multiplicación</option>
+            <option value="div">División</option>
+          </select>
+        </label>
+        <button class="btn" type="submit">Calcular</button>
+        <div id="mathResult" class="muted" style="margin-top:.5rem"></div>
+      </form>
+    </section>
+
+    <section class="module" aria-labelledby="m3">
+      <h3 id="m3">Módulo 3 — Escritura</h3>
+      <p>Completa la oración: "Para vivir en armonía debemos practicar el _______"</p>
+      <form id="writeForm">
+        <label for="wf1">Palabra</label>
+        <input id="wf1" type="text" placeholder="Escribe aquí">
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <section class="module" aria-labelledby="m4">
+      <h3 id="m4">Módulo 4 — Ciudadanía</h3>
+      <form id="ciuForm">
+        <fieldset>
+          <legend>¿La participación en la comunidad es un derecho?</legend>
+          <label><input type="radio" name="c1" value="true"> Sí</label><br>
+          <label><input type="radio" name="c1" value="false"> No</label>
+        </fieldset>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <section class="module" aria-labelledby="m5">
+      <h3 id="m5">Módulo 5 — Biología</h3>
+      <p>Pregunta: ¿Qué órgano de la planta realiza la fotosíntesis?</p>
+      <form id="bioForm">
+        <label><input type="radio" name="b1" value="root"> Raíz</label><br>
+        <label><input type="radio" name="b1" value="stem"> Tallo</label><br>
+        <label><input type="radio" name="b1" value="leaf"> Hoja</label>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <section class="module" aria-labelledby="m6">
+      <h3 id="m6">Módulo 6 — Artes</h3>
+      <p>Elige un color favorito y comparte por qué te inspira.</p>
+      <form id="artForm">
+        <label for="favcolor">Color</label>
+        <input id="favcolor" type="color" value="#ff0000">
+        <label for="acolorwhy">¿Por qué?</label>
+        <input id="acolorwhy" type="text" placeholder="Tu respuesta">
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo"><small>© 2025 TecnoSaberes - "Aprender es para todos"</small></footer>
+</body>
+</html>
+

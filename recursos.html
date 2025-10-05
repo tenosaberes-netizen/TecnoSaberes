@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Recursos - TecnoSaberes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip">Saltar al contenido</a>
+  <header role="banner">
+    <div class="brand"><img src="logo.png" alt="Logo de TecnoSaberes"><h1>TecnoSaberes</h1></div>
+    <nav role="navigation"><a href="index.html">Inicio</a><a href="recursos.html" aria-current="page">Recursos</a><a href="ejercicios.html">Ejercicios</a></nav>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section class="card" aria-labelledby="res-title">
+      <h2 id="res-title">Materiales descargables y multimedia</h2>
+      <p class="muted">Accede a lecturas, PDFs y videos con subtítulos.</p>
+
+      <div class="grid" style="margin-top:1rem">
+        <article class="card" aria-labelledby="pdf1">
+          <h3 id="pdf1">Guía rápida: Accesibilidad en el aula (PDF)</h3>
+          <p class="muted">Descarga una guía práctica (archivo de ejemplo).</p>
+          <a class="linkish" href=https://archivos.agenciaeducacion.cl/Taller_Inclusion_para_todos_y_todas_para_estudiantes.pdf target="_blank" rel="noopener" > ver PDF</a><br>
+          <a class="linkish" href=https://educacionparacompartir.org/wp-content/uploads/2022/11/15-juegos-por-la-inclusio%CC%81n-Digital.pdf target="_blank" rel="noopener" > ver PDF</a><br>
+        </article>
+
+        <article class="card" aria-labelledby="text1">
+          <h3 id="text1">Lectura: Principios de inclusión</h3>
+          <p class="muted">Lee en pantalla o usa el botón de lectura en voz.</p>
+          <div id="reading1"><p>La inclusión en la escuela implica adaptaciones curriculares y apoyo a la diversidad para que todos aprendan. La educación inclusiva garantiza que todos los estudiantes, sin importar sus características personales, sociales o culturales, tengan acceso a una educación de calidad y participen activamente en ella. Se basa en adaptar las escuelas y los métodos de enseñanza a las necesidades de cada alumno, eliminando barreras y fomentando un ambiente de respeto por la diversidad para que cada uno pueda alcanzar su máximo potencial. </p></div>
+          <div style="margin-top:.5rem"><button class="btn" data-tts="#reading1">Escuchar lectura</button></div>
+        </article>
+
+        <article class="card" aria-labelledby="video1">
+          <h3 id="video1">Video: ¿Qué es la educación inclusiva?</h3>
+          <p class="muted">Video de ejemplo con opción para activar subtítulos.</p>
+          <div class="media">
+            <video id="demoVideo" controls crossorigin="anonymous" aria-label="Video sobre inclusión">
+              <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+              Tu navegador no soporta video.
+            </video>
+            <div style="display:flex;gap:.5rem">
+              <button class="btn" id="playVideoCaptions">Activar subtítulos</button>
+              <button class="linkish" id="showTranscript">Ver transcripción</button>
+            </div>
+            Disfruta de estos juegos mientras aprendes de una forma divertida.
+            <div style="width: 100%;"><div style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;"><iframe title="Juego Memoria" frameborder="0" width="1200" height="675" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="https://view.genially.com/68db401b9e9ddbb267812203" type="text/html" allowscriptaccess="always" allowfullscreen="true" scrolling="yes" allownetworking="all"></iframe> </div> </div>
+            <div style="width: 100%;"><div style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;"><iframe title="Escape viaje submarino" frameborder="0" width="1200" height="675" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="https://view.genially.com/68db47d33caa0684f597370e" type="text/html" allowscriptaccess="always" allowfullscreen="true" scrolling="yes" allownetworking="all"></iframe> </div> </div>
+            <div id="transcript" class="card transcript muted" hidden style="margin-top:.6rem"></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo"><small>© 2025 TecnoSaberes - "Aprender es para todos" </small></footer>
+</body>
+</html>

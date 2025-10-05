@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Registro - TecnoSaberes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip">Saltar al contenido</a>
+
+  <header role="banner">
+    <div class="brand">
+      <img src="logo.png" alt="Logo de TecnoSaberes">
+      <h1>TecnoSaberes</h1>
+    </div>
+
+    <nav role="navigation" class="main-nav">
+      <a href="index.html" class="nav-btn">Inicio</a>
+      <a href="recursos.html" class="nav-btn">Recursos</a>
+      <a href="ejercicios.html" class="nav-btn">Ejercicios</a>
+    </nav>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section class="card" aria-labelledby="rtitle">
+      <h2 id="rtitle">Crea tu cuenta</h2>
+      <form id="registerForm" aria-describedby="rhelp">
+        <div id="rhelp" class="muted">Registro demo: datos locales en tu navegador.</div>
+
+        <label for="rname">Nombre completo</label>
+        <input id="rname" name="name" type="text" required>
+
+        <label for="remail">Correo electrónico</label>
+        <input id="remail" name="email" type="email" required>
+
+        <label for="rpassword">Contraseña</label>
+        <input id="rpassword"
+
